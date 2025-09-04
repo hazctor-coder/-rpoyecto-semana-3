@@ -1,0 +1,8 @@
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\bin\Debug\semana 3 practica 2.exe.config
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\bin\Debug\semana 3 practica 2.exe
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\bin\Debug\semana 3 practica 2.pdb
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\obj\Debug\semana 3 practica 2.csproj.AssemblyReference.cache
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\obj\Debug\semana 3 practica 2.csproj.CoreCompileInputs.cache
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\obj\Debug\semana 3 practica 2.exe
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\obj\Debug\semana 3 practica 2.pdb
+D:\clase 2406\semana 3\semana 3 practica\semana 3 practica 2\obj\Debug\semana 3 practica 2.exe.config
